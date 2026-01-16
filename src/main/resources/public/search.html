@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script4.js" defer></script>
+    <title>Title</title>
+</head>
+<body>
+    <h2 class="pageTitle">
+        edit/update page - projekt cz.1b
+    </h2>
+
+    <div class="links">
+        <a href="index.html">index</a>
+        <a href="cars.html">edit/update cars</a>
+        <a href="admin.html">generate invoice</a>
+        <a href="search.html">search invoices</a>
+    </div>
+
+    <div class="mainContent2">
+        <div class="leftContent">
+            <button class="btn" id="generateBtn" >generuj</button>
+            <button class="btn" id="genInvAllCars">faktura za wszystkie auta</button>
+            <div id="invAllCarsLinks"></div>
+            <select id="chooseYear">
+                <script>
+                    sel = document.getElementById("chooseYear").innerHTML
+                    for(let i=2000;i<2006;i++){
+                        document.getElementById("chooseYear").innerHTML += `<option>${i}</option>`
+                    }
+                </script>
+            </select>
+            <button class="btn" id="genInvByDate">faktura - auta z jednego rocznika</button>
+            <div id="invByDateLinks"></div>
+            <input id="startPrice" type="number" min="10000" value="10000">
+            <input id="endPrice" type="number" min="10001" value="1000000">
+            <button class="btn" id="genInvByPrice">faktura - auta z zakresu cenowego</button>
+            <div id="invByPriceLinks"></div>
+        </div>
+        <div class="rightContent">
+            <div class="mainTable" id="mainTable">
+
+            </div>
+        </div>
+    </div>
+
+   
+
+</body>
+</html>
